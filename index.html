@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>MORE International Realty · Avaliação de Patrimônio · Flórida</title>
+<meta name="description" content="Seu patrimônio na Flórida pode valer mais do que você imagina. Avaliação estratégica, precisa e confidencial." />
+<meta property="og:title" content="MORE International Realty · Avaliação de Patrimônio · Flórida" />
+<meta property="og:description" content="Avaliação estratégica, precisa e confidencial do seu patrimônio na Flórida." />
+<meta property="og:type" content="website" />
+<style>
+@font-face{font-family:'Trade Gothic';src:url('trade-gothic.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Trade Gothic';src:url('trade-gothic-bold.ttf') format('truetype');font-weight:700;font-style:normal;font-display:swap}
+
+:root{
+  --navy:#02081b;
+  --cream:#f4efe9;
+  --ice:#ececec;
+  --salmon:#f28f7b;
+  --white:#ffffff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--navy);background:var(--white);line-height:1.5;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.pillar .letter,.pillar .tag,.stat .n{font-family:'Trade Gothic',Arial,sans-serif}
+p,.hero p,.reason p,footer .desc,footer ul li,.field input,.field select{font-family:Arial,Helvetica,sans-serif}
+.container{max-width:1400px;margin:0 auto;padding:0 20px}
+@media(min-width:640px){.container{padding:0 32px}}
+.eyebrow{font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase}
+.line{width:64px;height:1px;background:var(--salmon);border:0;margin:20px 0 0}
+.line.center{margin-left:auto;margin-right:auto}
+
+/* Header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:all .3s}
+header.scrolled{background:rgba(2,8,27,.95);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.hdr{display:flex;align-items:center;justify-content:space-between;padding:24px 20px;transition:padding .3s;max-width:1400px;margin:0 auto}
+@media(min-width:640px){.hdr{padding:32px}}
+header.scrolled .hdr{padding:14px 20px}
+@media(min-width:640px){header.scrolled .hdr{padding:16px 32px}}
+.hdr img{height:44px;width:auto;filter:brightness(0) invert(1);transition:height .3s}
+header.scrolled .hdr img{height:30px}
+.nav{display:none;gap:40px;align-items:center}
+@media(min-width:768px){.nav{display:flex}}
+.nav a{color:rgba(255,255,255,.85);font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase}
+.nav a:hover{opacity:.7}
+.burger{display:flex;flex-direction:column;gap:5px;background:none;border:0;padding:8px;cursor:pointer}
+@media(min-width:768px){.burger{display:none}}
+.burger span{width:24px;height:1px;background:#fff}
+.mobile-menu{display:none;background:var(--navy);margin:0 20px;padding:24px;border:1px solid rgba(255,255,255,.15)}
+.mobile-menu.open{display:flex;flex-direction:column;gap:16px}
+.mobile-menu a{color:rgba(255,255,255,.85);font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase}
+
+/* Hero */
+.hero{position:relative;min-height:100svh;overflow:hidden;background:var(--navy);color:#fff}
+.hero img.bg{position:absolute;inset:0;width:100%;height:112%;object-fit:cover;opacity:.85}
+.hero .grad1{position:absolute;inset:0;background:linear-gradient(90deg,var(--navy) 0%,rgba(2,8,27,.74) 30%,rgba(2,8,27,.22) 68%,rgba(2,8,27,.56) 100%)}
+.hero .grad2{position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,8,27,.35) 0%,rgba(2,8,27,.14) 42%,var(--navy) 100%)}
+.hero-inner{position:relative;max-width:1400px;margin:0 auto;padding:96px 20px 64px;min-height:100svh;display:flex;flex-direction:column;justify-content:center}
+@media(min-width:640px){.hero-inner{padding:128px 32px 56px;justify-content:flex-end}}
+@media(min-width:768px){.hero-inner{padding:160px 32px 80px}}
+.hero h1{font-size:28px;font-weight:800;line-height:1.08;text-transform:uppercase;margin-top:24px;max-width:820px}
+.hero h1 span{font-weight:400}
+@media(min-width:640px){.hero h1{font-size:48px}}
+@media(min-width:768px){.hero h1{font-size:60px}}
+@media(min-width:1024px){.hero h1{font-size:76px}}
+.hero p{margin-top:24px;max-width:520px;color:rgba(255,255,255,.8);font-size:14px;line-height:1.65}
+@media(min-width:640px){.hero p{font-size:16px}}
+@media(min-width:768px){.hero p{font-size:18px}}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:16px 28px;border:1px solid rgba(255,255,255,.55);color:#fff;font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;transition:all .3s;cursor:pointer;background:transparent;margin-top:40px}
+.btn:hover{background:#fff;color:var(--navy)}
+.btn-dark{border-color:var(--navy);background:var(--navy);color:#fff;width:100%;justify-content:center;padding:20px 32px}
+.btn-dark:hover{background:transparent;color:var(--navy)}
+
+/* Sections */
+section{padding:56px 0}
+@media(min-width:640px){section{padding:96px 0}}
+@media(min-width:768px){section{padding:128px 0}}
+.bg-white{background:#fff}
+.bg-cream{background:var(--cream)}
+.bg-navy{background:var(--navy);color:#fff}
+h2{font-size:24px;font-weight:800;line-height:1.15;text-transform:uppercase;margin-top:24px;max-width:900px}
+h2 span{font-weight:400}
+@media(min-width:640px){h2{font-size:40px}}
+@media(min-width:768px){h2{font-size:48px}}
+.muted{color:rgba(2,8,27,.5)}
+.muted-light{color:rgba(255,255,255,.6)}
+
+/* Pillars */
+.pillars{display:grid;grid-template-columns:1fr;gap:32px 48px}
+@media(min-width:640px){.pillars{gap:64px 48px}}
+@media(min-width:768px){.pillars{grid-template-columns:1fr 1fr}}
+.pillar{border-top:1px solid rgba(2,8,27,.15);padding-top:24px;display:flex;gap:20px;align-items:flex-start}
+@media(min-width:640px){.pillar{padding-top:40px;gap:32px}}
+.pillar .letter{font-weight:800;line-height:1;font-size:clamp(56px,12vw,180px);color:var(--navy)}
+.pillar .word{color:var(--salmon);font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase}
+.pillar .tag{margin-top:12px;font-size:16px;font-weight:800;text-transform:uppercase;line-height:1.2}
+@media(min-width:640px){.pillar .tag{font-size:20px}}
+@media(min-width:768px){.pillar .tag{font-size:24px}}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:1fr;gap:48px}
+@media(min-width:768px){.stats{grid-template-columns:repeat(3,1fr)}}
+.stat{border-top:1px solid rgba(255,255,255,.2);padding-top:32px}
+.stat .n{font-size:40px;font-weight:800}
+@media(min-width:640px){.stat .n{font-size:60px}}
+@media(min-width:768px){.stat .n{font-size:72px}}
+
+/* Reasons */
+.reasons{display:grid;grid-template-columns:1fr;gap:40px;margin-top:64px}
+@media(min-width:768px){.reasons{grid-template-columns:repeat(3,1fr);gap:32px}}
+.reason{border-top:1px solid rgba(2,8,27,.15);padding-top:32px}
+.reason .n{color:var(--salmon);font-size:11px;font-weight:600;letter-spacing:.22em}
+.reason h3{margin-top:16px;font-size:20px;font-weight:800;text-transform:uppercase}
+.reason p{margin-top:16px;font-size:15px;line-height:1.65;color:rgba(2,8,27,.75);text-align:left}
+@media(min-width:640px){.reason p{text-align:justify}}
+
+/* Form */
+.form-wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+@media(min-width:640px){.form-wrap{padding:0 32px}}
+.form-head{text-align:center}
+form{display:grid;grid-template-columns:1fr;gap:24px;margin-top:56px}
+@media(min-width:768px){form{grid-template-columns:1fr 1fr}}
+.field{display:block}
+.field.full{grid-column:1/-1}
+.field .lbl{font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:rgba(2,8,27,.6);display:block}
+.field input,.field select{margin-top:12px;width:100%;border:0;border-bottom:1px solid rgba(2,8,27,.25);background:transparent;padding:12px 0;font:inherit;color:var(--navy);outline:none;transition:border-color .2s}
+.field input:focus,.field select:focus{border-color:var(--navy)}
+.submit-wrap{grid-column:1/-1;margin-top:24px}
+.status{margin-top:16px;text-align:center;font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase}
+.status.ok{color:var(--navy)}
+.status.err{color:var(--salmon)}
+.form-note{margin-top:24px;text-align:center;font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:rgba(2,8,27,.5)}
+
+/* Footer */
+footer{background:var(--navy);color:#fff;padding:80px 0}
+.foot{display:grid;grid-template-columns:1fr;gap:40px}
+@media(min-width:768px){.foot{grid-template-columns:1fr auto;align-items:flex-end}}
+footer img{height:40px;filter:brightness(0) invert(1)}
+footer .desc{margin-top:32px;max-width:420px;font-size:14px;line-height:1.65;color:rgba(255,255,255,.7);text-align:left}
+@media(min-width:640px){footer .desc{text-align:justify}}
+footer ul{list-style:none}
+footer ul li{margin-top:12px;font-size:14px}
+@media(min-width:768px){footer ul{text-align:right}}
+footer hr{margin-top:64px;border:0;height:1px;background:rgba(255,255,255,.15)}
+footer .copy{margin-top:32px;font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.4)}
+
+/* WhatsApp float */
+.wa{position:fixed;bottom:20px;right:20px;z-index:50;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .2s}
+.wa:hover{transform:scale(1.1)}
+@media(min-width:768px){.wa{bottom:32px;right:32px;width:64px;height:64px}}
+.wa svg{width:28px;height:28px}
+
+/* Reveal */
+[data-reveal]{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
+[data-reveal].vis{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="hdr">
+    <a href="#top"><img src="logo.png" alt="MORE International Realty"/></a>
+    <nav class="nav">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#form">Contato</a>
+    </nav>
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('mm').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mm">
+    <a href="#como-funciona" onclick="document.getElementById('mm').classList.remove('open')">Como funciona</a>
+    <a href="#form" onclick="document.getElementById('mm').classList.remove('open')">Contato</a>
+  </div>
+</header>
+
+<section id="top" class="hero">
+  <img src="hero.jpeg" alt="Edifícios de luxo na Flórida ao entardecer" class="bg" id="heroBg"/>
+  <div class="grad1"></div><div class="grad2"></div>
+  <div class="hero-inner" data-reveal>
+    <span class="eyebrow" style="color:rgba(255,255,255,.7)">Avaliação de Patrimônio · Flórida</span>
+    <hr class="line"/>
+    <h1>Seu patrimônio na Flórida <span>pode valer mais do que você imagina.</span></h1>
+    <p>Informe o endereço e receba uma avaliação estratégica, precisa e confidencial.</p>
+    <a href="#form" class="btn">Receba uma avaliação gratuita</a>
+  </div>
+</section>
+
+<section class="bg-white">
+  <div class="container" data-reveal>
+    <span class="eyebrow muted">MORE International Realty</span>
+    <hr class="line"/>
+    <h2>O mercado muda. <span>O valor do seu patrimônio também.</span></h2>
+  </div>
+</section>
+
+<section id="como-funciona" class="bg-cream">
+  <div class="container">
+    <div class="pillars">
+      <article class="pillar" data-reveal><span class="letter">M</span><div><span class="word">MARKET</span><p class="tag">Inteligência de mercado em tempo real.</p></div></article>
+      <article class="pillar" data-reveal><span class="letter">O</span><div><span class="word">OPPORTUNITIES</span><p class="tag">Identificamos o potencial que outros não veem.</p></div></article>
+      <article class="pillar" data-reveal><span class="letter">R</span><div><span class="word">RESULTS</span><p class="tag">Precisão que sustenta decisões de alto valor.</p></div></article>
+      <article class="pillar" data-reveal><span class="letter">E</span><div><span class="word">EXCELLENCE</span><p class="tag">Do primeiro contato ao resultado final.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="bg-navy">
+  <div class="container">
+    <div class="stats">
+      <div class="stat" data-reveal><div class="n">500+</div><div class="eyebrow muted-light" style="margin-top:16px">Ativos avaliados</div></div>
+      <div class="stat" data-reveal><div class="n">98%</div><div class="eyebrow muted-light" style="margin-top:16px">Precisão nas estimativas</div></div>
+      <div class="stat" data-reveal><div class="n">15+</div><div class="eyebrow muted-light" style="margin-top:16px">Anos no mercado</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-white">
+  <div class="container" data-reveal>
+    <span class="eyebrow muted">Por que saber agora?</span>
+    <hr class="line"/>
+    <h2>Quem conhece o valor do seu patrimônio <span>negocia melhor.</span></h2>
+    <div class="reasons">
+      <div class="reason" data-reveal><div class="n">01</div><h3>Precisão estratégica</h3><p>Avaliação baseada em dados reais do mercado da Flórida, não em estimativas genéricas.</p></div>
+      <div class="reason" data-reveal><div class="n">02</div><h3>Confidencialidade total</h3><p>Suas informações e seu patrimônio tratados com discrição absoluta.</p></div>
+      <div class="reason" data-reveal><div class="n">03</div><h3>Decisão com fundamento</h3><p>Vender, manter ou investir. A clareza começa aqui.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="form" class="bg-cream">
+  <div class="form-wrap" data-reveal>
+    <div class="form-head">
+      <span class="eyebrow muted">Avaliação · Confidencial</span>
+      <hr class="line center"/>
+      <h2 style="margin-left:auto;margin-right:auto">Pronto para descobrir <span>o valor real?</span></h2>
+      <p style="margin:24px auto 0;max-width:520px;font-size:15px;line-height:1.65;color:rgba(2,8,27,.75)">Insira o endereço e dê o primeiro passo com inteligência.</p>
+    </div>
+    <form id="form" onsubmit="return submitForm(event)">
+      <label class="field full"><span class="lbl">Endereço do imóvel</span><input name="endereco" required/></label>
+      <label class="field full"><span class="lbl">Tipo de propriedade</span>
+        <select name="tipo" required>
+          <option value="" disabled selected>Selecione</option>
+          <option>Residencial</option><option>Comercial</option><option>Em construção</option>
+          <option>Condomínio/Apartamento</option><option>Casa geminada</option><option>Terreno</option>
+        </select>
+      </label>
+      <label class="field"><span class="lbl">Nome</span><input name="nome" required/></label>
+      <label class="field"><span class="lbl">Sobrenome</span><input name="sobrenome" required/></label>
+      <label class="field"><span class="lbl">Email</span><input type="email" name="email" required/></label>
+      <label class="field"><span class="lbl">Telefone</span><input type="tel" name="telefone" required/></label>
+      <div class="submit-wrap">
+        <button type="submit" class="btn btn-dark" id="submitBtn">Enviar solicitação</button>
+        <p class="status" id="status" style="display:none"></p>
+        <p class="form-note">Confidencial · Sem compromisso · Retorno em até 24h</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot">
+      <div>
+        <img src="logo.png" alt="MORE International Realty"/>
+        <p class="desc">You deserve <strong style="color:#fff">More.</strong> Avaliação estratégica, precisa e confidencial do seu patrimônio na Flórida.</p>
+      </div>
+      <ul>
+        <li><a href="mailto:roberta@morelati.com" style="color:rgba(255,255,255,.8)">roberta@morelati.com</a></li>
+        <li><a href="tel:+13053974726" style="color:rgba(255,255,255,.8)">+1 305 397-4726</a></li>
+      </ul>
+    </div>
+    <hr/>
+    <p class="copy">© 2025 More International Realty · Florida Licensed Broker · All rights reserved.</p>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/13053974726?text=Ol%C3%A1%20Roberta!%20Vim%20pelo%20site%20e%20gostaria%20de%20uma%20avalia%C3%A7%C3%A3o%20do%20meu%20im%C3%B3vel%20na%20Fl%C3%B3rida." target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M19.11 17.205c-.372 0-1.088 1.39-1.518 1.39a.63.63 0 0 1-.315-.1c-.802-.402-1.504-.817-2.163-1.447-.545-.516-1.146-1.29-1.46-1.963a.426.426 0 0 1-.073-.215c0-.33.99-.945.99-1.49 0-.143-.73-2.09-.832-2.335-.143-.372-.214-.487-.6-.487-.187 0-.36-.043-.53-.043-.302 0-.53.115-.746.315-.688.645-1.032 1.318-1.06 2.264v.114c-.015.99.472 1.977 1.017 2.78 1.23 1.82 2.506 3.41 4.554 4.34.616.287 2.035.888 2.722.888.817 0 2.15-.515 2.478-1.318.13-.302.19-.63.19-.946 0-.058 0-.144-.03-.187-.13-.212-1.782-.982-2.036-1.06zM16.28 4C9.7 4 4.4 9.3 4.4 15.88c0 2.14.588 4.135 1.605 5.834L4 28l6.42-2.005a11.6 11.6 0 0 0 5.86 1.58h.006c6.577 0 12.014-5.3 12.014-11.88 0-3.19-1.316-6.185-3.575-8.44A11.77 11.77 0 0 0 16.28 4zm0 21.813c-1.71 0-3.377-.458-4.83-1.325l-.343-.203-3.582 1.117 1.16-3.478-.226-.36a9.803 9.803 0 0 1-1.51-5.243c0-5.42 4.412-9.83 9.847-9.83 2.63 0 5.11.988 6.973 2.85a9.874 9.874 0 0 1 2.874 6.98c0 5.42-4.386 9.83-9.807 9.83z"/></svg>
+</a>
+
+<script>
+// Header scroll
+const hdr=document.getElementById('hdr');
+const heroBg=document.getElementById('heroBg');
+addEventListener('scroll',()=>{
+  hdr.classList.toggle('scrolled',scrollY>40);
+  if(heroBg)heroBg.style.transform=`translate3d(0,${scrollY*.18}px,0) scale(1.08)`;
+},{passive:true});
+
+// Reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{threshold:.14,rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('[data-reveal]').forEach(el=>io.observe(el));
+
+// Form
+async function submitForm(e){
+  e.preventDefault();
+  const btn=document.getElementById('submitBtn');
+  const status=document.getElementById('status');
+  const fd=new FormData(e.target);
+  const data=Object.fromEntries(fd);
+  data._subject=`Nova solicitação de avaliação — ${data.nome} ${data.sobrenome}`;
+  btn.disabled=true;btn.textContent='Enviando...';status.style.display='none';
+  try{
+    const r=await fetch('https://formspree.io/f/meebbepv',{method:'POST',headers:{Accept:'application/json','Content-Type':'application/json'},body:JSON.stringify(data)});
+    if(!r.ok)throw 0;
+    status.textContent='Solicitação enviada! Retornaremos em até 24h.';status.className='status ok';status.style.display='block';
+    const msg=`Olá Roberta! Gostaria de uma avaliação do meu imóvel.%0A%0A*Endereço:* ${data.endereco}%0A*Tipo:* ${data.tipo}%0A*Nome:* ${data.nome} ${data.sobrenome}%0A*Email:* ${data.email}%0A*Telefone:* ${data.telefone}`;
+    window.open(`https://wa.me/13053974726?text=${msg}`,'_blank');
+  }catch{
+    status.textContent='Não foi possível enviar. Tente novamente ou fale pelo WhatsApp.';status.className='status err';status.style.display='block';
+  }finally{
+    btn.disabled=false;btn.textContent='Enviar solicitação';
+  }
+  return false;
+}
+</script>
+</body>
+</html>
